@@ -68,7 +68,7 @@ if(p==='urun')v=prod(a);else if(p==='birim')v=unit(a);else if(p==='hakkimizda')v
 else if(p==='misyon')v=hero('Misyon-Vizyon')+`<div class="container py-5"><div class="row g-4"><div class="col-md-6"><div class="cardx p-4 h-100"><h2 class="h4">Misyonumuz</h2><p>${esc(D.pages.ms)}</p></div></div><div class="col-md-6"><div class="cardx p-4 h-100"><h2 class="h4">Vizyonumuz</h2><p>${esc(D.pages.vz)}</p></div></div></div></div>`;
 else if(p==='duyurular')v=hero('Tüm Duyurular')+`<div class="container py-5">${newsList(sorted())}</div>`;
 else if(p==='rakamlar')v=rak();else if(p==='iletisim')v=contact();else v=home();
-app.innerHTML=v;app.classList.remove('fade');void app.offsetWidth;app.classList.add('fade');scrollTo(0,0);
+app.innerHTML=v;app.classList.remove('enter');void app.offsetWidth;app.classList.add('enter');scrollTo(0,0);
 if(!p)new bootstrap.Carousel('#sl',{interval:4000,ride:'carousel'});if(p==='rakamlar')charts()}
 addEventListener('hashchange',route);route();
 </script></body></html>
