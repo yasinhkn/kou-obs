@@ -194,7 +194,7 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: #FFDC11;
+  background-color: rgb(7, 145, 81);
   z-index: 999999;
   display: flex;
   align-items: center;
